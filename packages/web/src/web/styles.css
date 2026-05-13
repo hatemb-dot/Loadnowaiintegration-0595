@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.625rem;
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: hsl(222 47% 7%);
+  --color-foreground: hsl(210 40% 95%);
+  --color-card: hsl(222 47% 10%);
+  --color-card-foreground: hsl(210 40% 95%);
+  --color-popover: hsl(222 47% 10%);
+  --color-popover-foreground: hsl(210 40% 95%);
+  --color-primary: hsl(199 89% 48%);
+  --color-primary-foreground: hsl(222 47% 7%);
+  --color-secondary: hsl(222 47% 15%);
+  --color-secondary-foreground: hsl(210 40% 85%);
+  --color-muted: hsl(222 47% 14%);
+  --color-muted-foreground: hsl(215 20% 55%);
+  --color-accent: hsl(222 47% 15%);
+  --color-accent-foreground: hsl(210 40% 95%);
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+  --color-border: hsl(222 30% 18%);
+  --color-input: hsl(222 30% 18%);
+  --color-ring: hsl(199 89% 48%);
+  --color-chart-1: hsl(199 89% 48%);
+  --color-chart-2: hsl(160 84% 39%);
+  --color-chart-3: hsl(30 80% 55%);
+  --color-chart-4: hsl(280 65% 60%);
+  --color-chart-5: hsl(340 75% 55%);
+  --color-sidebar: hsl(222 47% 9%);
+  --color-sidebar-foreground: hsl(210 40% 85%);
+  --color-sidebar-primary: hsl(199 89% 48%);
+  --color-sidebar-primary-foreground: hsl(0 0% 100%);
+  --color-sidebar-accent: hsl(222 47% 15%);
+  --color-sidebar-accent-foreground: hsl(210 40% 95%);
+  --color-sidebar-border: hsl(222 30% 16%);
+  --color-sidebar-ring: hsl(199 89% 48%);
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(222 30% 25%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(222 30% 35%);
+}
+
+/* Gradient utilities */
+.gradient-card {
+  background: linear-gradient(135deg, hsl(222 47% 12%) 0%, hsl(222 47% 9%) 100%);
+  border: 1px solid hsl(222 30% 18%);
+}
+
+.gradient-stat-1 {
+  background: linear-gradient(135deg, hsl(199 50% 15%) 0%, hsl(222 47% 10%) 100%);
+  border: 1px solid hsl(199 40% 25%);
+}
+
+.gradient-stat-2 {
+  background: linear-gradient(135deg, hsl(280 40% 15%) 0%, hsl(222 47% 10%) 100%);
+  border: 1px solid hsl(280 30% 25%);
+}
+
+.gradient-stat-3 {
+  background: linear-gradient(135deg, hsl(160 40% 12%) 0%, hsl(222 47% 10%) 100%);
+  border: 1px solid hsl(160 30% 22%);
+}
+
+.gradient-stat-4 {
+  background: linear-gradient(135deg, hsl(340 40% 14%) 0%, hsl(222 47% 10%) 100%);
+  border: 1px solid hsl(340 30% 24%);
+}
+
+.gradient-alert {
+  background: linear-gradient(135deg, hsl(30 50% 14%) 0%, hsl(222 47% 10%) 100%);
+  border: 1px solid hsl(30 40% 25%);
+}
+
+.gradient-emergency {
+  background: linear-gradient(135deg, hsl(0 40% 15%) 0%, hsl(340 30% 12%) 100%);
+  border: 1px solid hsl(0 30% 25%);
+}
+
+.gradient-sidebar-active {
+  background: linear-gradient(135deg, hsl(199 89% 48%) 0%, hsl(250 70% 55%) 100%);
+}
+
+.gradient-button {
+  background: linear-gradient(135deg, hsl(160 84% 39%) 0%, hsl(199 89% 48%) 100%);
+}
+
+.gradient-button-purple {
+  background: linear-gradient(135deg, hsl(280 65% 55%) 0%, hsl(320 70% 55%) 100%);
+}

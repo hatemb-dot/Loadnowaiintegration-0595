@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "LoadNow AI",
+    "slug": "loadnow-ai",
+    "version": "1.0.0",
+    "scheme": "loadnow",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#0f172a"
+    },
+    "android": {
+      "package": "com.loadnowai_x8k2.runable",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0f172a"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.loadnowai_x8k2.runable",
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/logo.png",
+          "color": "#6366f1",
+          "sounds": [
+            "./assets/chime.wav"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "https://tlfn76t19r8yo95cvz3wp-preview-4200.runable.site/"
+    }
+  }
+}
